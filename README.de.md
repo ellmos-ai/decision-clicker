@@ -191,7 +191,7 @@ Decision Clicker wurde speziell für vertrauliche persönliche und unternehmeris
 - **Fail-Closed bei Sperren:** Schreiboperationen brechen unverzüglich ab, falls eine `LOCK*.txt`-Datei vorliegt.
 - **Eigene Lock-Claims:** Öffentliche Lock-Helfer übernehmen die neutrale Clicker-Sperre exklusiv. Eine bereits vorhandene gleichnamige Datei ist fremd; die Freigabe gelingt nur für den eigenen, bytegenau unveränderten Claim des aktuellen Prozesses.
 - **Byte-erhaltende Sicherungen:** Backups bewahren Byte-Reihenfolge, Zeichenkodierung (UTF-8 / UTF-8-SIG) und Zeilenenden exakt.
-- **Sicherheits-SLA:** Verbindlich in [SECURITY.md](SECURITY.md) hinterlegt (48h Erstreaktion, 5 Tage Triage via `security@open-bricks.org` und `security@ellmos.ai`).
+- **Sicherheitsmeldungen:** [SECURITY.md](SECURITY.md) beschreibt den vertraulichen Meldeweg und die Reaktionsfristen.
 
 ---
 
