@@ -191,7 +191,7 @@ Decision Clicker is specifically built for sensitive personal and organizational
 - **Fail-Closed Foreign Locks:** Writing halts immediately if any `LOCK*.txt` file exists in the chain directory.
 - **Owned Lock Claims:** Public lock helpers acquire the neutral Clicker lock exclusively. A pre-existing same-named file is foreign, and release succeeds only for the current process's own, byte-unchanged claim.
 - **Atomic Pre-Write Backups:** Backups preserve byte order, character encodings (UTF-8 / UTF-8-SIG), and line endings.
-- **Security SLA:** Documented in [SECURITY.md](SECURITY.md) with a 48h acknowledgment and 5-day triage commitment via `security@open-bricks.org` and `security@ellmos.ai`.
+- **Security reporting:** See [SECURITY.md](SECURITY.md) for private reporting and response times.
 
 ---
 
